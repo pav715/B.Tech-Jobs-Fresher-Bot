@@ -5946,3 +5946,25 @@
 [2026-11-29 21:53:22] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-11-29 21:55:36] No new jobs found. Total tracked: 1303
 [2026-11-29 21:55:36] Single-run cycle complete. Exiting.
+[2026-11-30 12:05:19] ============================================================
+[2026-11-30 12:05:19]   B.Tech Jobs Fresher - Telegram Bot
+[2026-11-30 12:05:19]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-11-30 12:05:19]   CHECK INTERVAL: Every 10 minutes
+[2026-11-30 12:05:19] ============================================================
+[2026-11-30 12:05:19] Loaded 1303 previously seen jobs.
+[2026-11-30 12:05:19] Window: sending jobs posted after 2026-11-29T21:53:22.560272
+[2026-11-30 12:05:19] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-11-30 12:07:51] Found 11 new jobs! Sending to Telegram...
+[2026-11-30 12:07:54]   Sent: [LinkedIn] Sales and service engineer @ CVANTUM HEALTHCARE PVT LTD | Hyderabad, Telangana, India
+[2026-11-30 12:07:57]   Sent: [LinkedIn] CA Fresher @ Welspun Living Limited | Hyderabad, Telangana, India
+[2026-11-30 12:08:00]   Sent: [LinkedIn] Forward Deployed Engineer @ ZUUZ | Hyderabad, Telangana, India
+[2026-11-30 12:08:02]   Sent: [LinkedIn] ASSOCIATE ENGINEER L1 @ Wipro | Hyderabad, Telangana, India
+[2026-11-30 12:08:06]   Sent: [LinkedIn] 3D Mechanical Design CAD Engineers (MCAD) 1-2 years experience @ Smaran Innovations | Hyderabad, Telangana, India
+[2026-11-30 12:08:09]   Sent: [LinkedIn] Data Engineer @ Cisco | Greater Hyderabad Area
+[2026-11-30 12:08:11]   Sent: [LinkedIn] Associate Data Scientist - AI/ML Job @ YASH Technologies | Hyderabad, Telangana, India
+[2026-11-30 12:08:14]   Sent: [LinkedIn] Product Engineer I-Full Stack Developer @ UST | Hyderabad, Telangana, India
+[2026-11-30 12:08:17]   Sent: [LinkedIn] Spclst , Software Engineering @ MSD | Hyderabad, Telangana, India
+[2026-11-30 12:08:20]   Sent: [LinkedIn] NGI Integration Specialist @ SGS | Hyderabad, Telangana, India
+[2026-11-30 12:08:22]   Sent: [LinkedIn] Lab Assistant - Physics Lab @ Amity University | Hyderabad, Telangana, India
+[2026-11-30 12:08:22] Done. Sent 11 new jobs. Total tracked: 1314
+[2026-11-30 12:08:22] Single-run cycle complete. Exiting.
