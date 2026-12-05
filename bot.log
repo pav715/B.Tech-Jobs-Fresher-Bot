@@ -6042,3 +6042,23 @@
 [2026-12-04 19:21:18] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-04 19:23:14] No new jobs found. Total tracked: 1334
 [2026-12-04 19:23:14] Single-run cycle complete. Exiting.
+[2026-12-05 11:01:36] ============================================================
+[2026-12-05 11:01:36]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-05 11:01:36]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-05 11:01:36]   CHECK INTERVAL: Every 10 minutes
+[2026-12-05 11:01:36] ============================================================
+[2026-12-05 11:01:36] Loaded 1334 previously seen jobs.
+[2026-12-05 11:01:36] Window: sending jobs posted after 2026-12-04T19:21:18.650149
+[2026-12-05 11:01:36] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-05 11:04:59] Found 9 new jobs! Sending to Telegram...
+[2026-12-05 11:05:02]   Sent: [LinkedIn] Azure Administrator Apprentice @ Crowe Capabilities Center – India | Greater Hyderabad Area
+[2026-12-05 11:05:05]   Sent: [LinkedIn] Palo Alto Firewall Engineer, Level 1 @ Flexiple | Hyderabad, Telangana, India
+[2026-12-05 11:05:08]   Sent: [LinkedIn] Software engineer @ Teradata | Hyderabad, Telangana, India
+[2026-12-05 11:05:10]   Sent: [LinkedIn] Client Data @ JPMorganChase | Hyderabad, Telangana, India
+[2026-12-05 11:05:13]   Sent: [LinkedIn] Data Science Solutions Specialist Intern @ Falcon Informatics | Hyderabad, Telangana, India
+[2026-12-05 11:05:16]   Sent: [LinkedIn] System Engineer @ True Tech Professionals | Hyderabad, Telangana, India
+[2026-12-05 11:05:19]   Sent: [LinkedIn] Network Operations Center Engineer @ True Tech Professionals | Hyderabad, Telangana, India
+[2026-12-05 11:05:22]   Sent: [LinkedIn] RTL Design Engineer @ AMD | Hyderabad, Telangana, India
+[2026-12-05 11:05:24]   Sent: [LinkedIn] Multimedia Graphic Designer @ EPOS GURU PRIVATE LIMITED | Hyderabad, Telangana, India
+[2026-12-05 11:05:24] Done. Sent 9 new jobs. Total tracked: 1343
+[2026-12-05 11:05:24] Single-run cycle complete. Exiting.
