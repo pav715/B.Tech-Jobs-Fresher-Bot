@@ -6100,3 +6100,17 @@
 [2026-12-06 22:00:05] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-06 22:02:05] No new jobs found. Total tracked: 1350
 [2026-12-06 22:02:05] Single-run cycle complete. Exiting.
+[2026-12-07 11:56:22] ============================================================
+[2026-12-07 11:56:22]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-07 11:56:22]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-07 11:56:22]   CHECK INTERVAL: Every 10 minutes
+[2026-12-07 11:56:22] ============================================================
+[2026-12-07 11:56:22] Loaded 1350 previously seen jobs.
+[2026-12-07 11:56:22] Window: sending jobs posted after 2026-12-06T22:00:05.831970
+[2026-12-07 11:56:22] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-07 11:57:48] Found 3 new jobs! Sending to Telegram...
+[2026-12-07 11:57:51]   Sent: [LinkedIn] Executive - Creative Designer @ ITC Limited - Foods Business Division (24 Mantra Organic) | Hyderabad, Telangana, India
+[2026-12-07 11:57:53]   Sent: [LinkedIn] Business Advisory New Associate - Voice @ Accenture in India | Hyderabad, Telangana, India
+[2026-12-07 11:57:56]   Sent: [LinkedIn] Networking Managed Services Engineer (L2) @ NTT DATA, Inc. | Greater Hyderabad Area
+[2026-12-07 11:57:56] Done. Sent 3 new jobs. Total tracked: 1353
+[2026-12-07 11:57:56] Single-run cycle complete. Exiting.
