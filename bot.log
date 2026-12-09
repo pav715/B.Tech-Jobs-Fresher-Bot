@@ -6136,3 +6136,25 @@
 [2026-12-08 18:56:22] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-08 18:59:12] No new jobs found. Total tracked: 1354
 [2026-12-08 18:59:12] Single-run cycle complete. Exiting.
+[2026-12-09 15:17:44] ============================================================
+[2026-12-09 15:17:44]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-09 15:17:44]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-09 15:17:44]   CHECK INTERVAL: Every 10 minutes
+[2026-12-09 15:17:44] ============================================================
+[2026-12-09 15:17:44] Loaded 1354 previously seen jobs.
+[2026-12-09 15:17:44] Window: sending jobs posted after 2026-12-08T18:56:22.476425
+[2026-12-09 15:17:44] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-09 15:20:30] Found 11 new jobs! Sending to Telegram...
+[2026-12-09 15:20:32]   Sent: [LinkedIn] Software Developer – Fresher @ Flexcellence | Hyderabad, Telangana, India
+[2026-12-09 15:20:35]   Sent: [LinkedIn] Business Analyst I, ROC Analytics @ Amazon | Hyderabad, Telangana, India
+[2026-12-09 15:20:40]   Sent: [LinkedIn] Junior Software Development Engineer in Test, Sales Engineering @ Apple | Hyderabad, Telangana, India
+[2026-12-09 15:20:43]   Sent: [LinkedIn] ENGINEER, PDPE @ Micron Technology | Hyderabad, Telangana, India
+[2026-12-09 15:20:45]   Sent: [LinkedIn] Silicon Validation Engineer @ Qualcomm | Greater Hyderabad Area
+[2026-12-09 15:20:48]   Sent: [LinkedIn] Engineer - Embedded SW Development @ GE Vernova | Greater Hyderabad Area
+[2026-12-09 15:20:51]   Sent: [LinkedIn] Junior Platform / DevOps Engineer @ FaceIntel Technologies | Hyderabad, Telangana, India
+[2026-12-09 15:20:53]   Sent: [LinkedIn] Associate/Senior Associate, Finacle Tester, Core Banking Technology @ DBS Bank | Greater Hyderabad Area
+[2026-12-09 15:20:56]   Sent: [LinkedIn] Quality Assurance Engineer @ ConglomerateIT India | Hyderabad, Telangana, India
+[2026-12-09 15:20:59]   Sent: [LinkedIn] Software Engineer II – Engineering QA @ Bristol Myers Squibb | Hyderabad, Telangana, India
+[2026-12-09 15:21:02]   Sent: [LinkedIn] FBS DevOps Engineer @ Capgemini | Hyderabad, Telangana, India
+[2026-12-09 15:21:02] Done. Sent 11 new jobs. Total tracked: 1365
+[2026-12-09 15:21:02] Single-run cycle complete. Exiting.
