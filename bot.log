@@ -6197,3 +6197,28 @@
 [2026-12-11 18:32:25] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-11 18:34:09] No new jobs found. Total tracked: 1383
 [2026-12-11 18:34:09] Single-run cycle complete. Exiting.
+[2026-12-12 17:11:29] ============================================================
+[2026-12-12 17:11:29]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-12 17:11:29]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-12 17:11:29]   CHECK INTERVAL: Every 10 minutes
+[2026-12-12 17:11:29] ============================================================
+[2026-12-12 17:11:29] Loaded 1383 previously seen jobs.
+[2026-12-12 17:11:29] Window: sending jobs posted after 2026-12-11T18:32:25.358088
+[2026-12-12 17:11:29] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-12 17:13:45] Found 14 new jobs! Sending to Telegram...
+[2026-12-12 17:13:48]   Sent: [LinkedIn] Analyst, Sustainable Procurement @ IFF | Greater Hyderabad Area
+[2026-12-12 17:13:51]   Sent: [LinkedIn] Java Full Stack Developer – Fresher @ Tark Innovation Private Limited | Hyderabad, Telangana, India
+[2026-12-12 17:13:54]   Sent: [LinkedIn] Software Engineering AMTS @ SalesForce-ad | Hyderabad, Telangana, India
+[2026-12-12 17:13:56]   Sent: [LinkedIn] Environmental Engineer @ PRAGATHI LABS AND CONSULTANTS PRIVATE LIMITED | Hyderabad, Telangana, India
+[2026-12-12 17:13:59]   Sent: [LinkedIn] RAMS ENGINEER @ MEDHA | Hyderabad, Telangana, India
+[2026-12-12 17:14:02]   Sent: [LinkedIn] ServiceNow Engineer - ESG, Health & Safety @ Micron Technology | Hyderabad, Telangana, India
+[2026-12-12 17:14:05]   Sent: [LinkedIn] Python Backend Developer @ Nextenti Tech Private Limited | Hyderabad, Telangana, India
+[2026-12-12 17:14:08]   Sent: [LinkedIn] Senior Software Engineer 2 @ ModMed India | Hyderabad, Telangana, India
+[2026-12-12 17:14:11]   Sent: [LinkedIn] Senior Software Engineer I/II @ Verisk | Hyderabad, Telangana, India
+[2026-12-12 17:14:14]   Sent: [LinkedIn] SAP BTP Consultant @ Deloitte | Hyderabad, Telangana, India
+[2026-12-12 17:14:17]   Sent: [LinkedIn] Senior Engineer Design @ Micron Technology | Hyderabad, Telangana, India
+[2026-12-12 17:14:20]   Sent: [LinkedIn] Senior Siicon Engineer- DFT @ Microsoft | Hyderabad, Telangana, India
+[2026-12-12 17:14:23]   Failed: ASIC Digital Design , Staff Engineer
+[2026-12-12 17:14:26]   Sent: [LinkedIn] Technical Recruiter @ GC Technologies Pvt Ltd | Hyderabad, Telangana, India
+[2026-12-12 17:14:26] Done. Sent 13 new jobs. Total tracked: 1396
+[2026-12-12 17:14:26] Single-run cycle complete. Exiting.
