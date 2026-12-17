@@ -6294,3 +6294,20 @@
 [2026-12-16 22:16:17] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-16 22:18:54] No new jobs found. Total tracked: 1415
 [2026-12-16 22:18:54] Single-run cycle complete. Exiting.
+[2026-12-17 08:44:37] ============================================================
+[2026-12-17 08:44:37]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-17 08:44:37]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-17 08:44:37]   CHECK INTERVAL: Every 10 minutes
+[2026-12-17 08:44:37] ============================================================
+[2026-12-17 08:44:37] Loaded 1415 previously seen jobs.
+[2026-12-17 08:44:37] Window: sending jobs posted after 2026-12-16T22:16:17.693070
+[2026-12-17 08:44:37] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-17 08:46:39] Found 6 new jobs! Sending to Telegram...
+[2026-12-17 08:46:42]   Sent: [LinkedIn] Finishing engineer @ Raksitr Yogi Developers & Associates India Pvt Ltd | Hyderabad, Telangana, India
+[2026-12-17 08:46:45]   Sent: [LinkedIn] Software Engineer - AI First @ Bonterra | Hyderabad, Telangana, India
+[2026-12-17 08:46:48]   Sent: [LinkedIn] AI ENGINEER L1 @ Wipro | Hyderabad, Telangana, India
+[2026-12-17 08:46:50]   Sent: [LinkedIn] Senior Member, Tech (Comply Tech) - Frontend @ D. E. Shaw India Private Limited | Hyderabad, Telangana, India
+[2026-12-17 08:46:53]   Sent: [LinkedIn] eCommerce Solutions Developer @ Flexiple | Hyderabad, Telangana, India
+[2026-12-17 08:46:56]   Sent: [LinkedIn] Founding Engineer @ 3niT.ai | Hyderabad, Telangana, India
+[2026-12-17 08:46:56] Done. Sent 6 new jobs. Total tracked: 1421
+[2026-12-17 08:46:56] Single-run cycle complete. Exiting.
