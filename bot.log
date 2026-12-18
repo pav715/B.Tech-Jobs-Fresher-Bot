@@ -6321,3 +6321,17 @@
 [2026-12-17 16:48:31] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-17 16:51:09] No new jobs found. Total tracked: 1421
 [2026-12-17 16:51:09] Single-run cycle complete. Exiting.
+[2026-12-18 08:38:56] ============================================================
+[2026-12-18 08:38:56]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-18 08:38:56]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-18 08:38:56]   CHECK INTERVAL: Every 10 minutes
+[2026-12-18 08:38:56] ============================================================
+[2026-12-18 08:38:56] Loaded 1421 previously seen jobs.
+[2026-12-18 08:38:56] Window: sending jobs posted after 2026-12-17T16:48:31.662630
+[2026-12-18 08:38:56] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-18 08:40:26] Found 3 new jobs! Sending to Telegram...
+[2026-12-18 08:40:29]   Sent: [LinkedIn] UI/UX Designer (Web & Mobile Applications) @ The Brand Chimp | Hyderabad, Telangana, India
+[2026-12-18 08:40:32]   Sent: [LinkedIn] Flutter Developer (0-1 Year Experience) @ The Brand Chimp | Hyderabad, Telangana, India
+[2026-12-18 08:40:34]   Sent: [LinkedIn] Full stack developer intern @ HireveinAI | Hyderabad, Telangana, India
+[2026-12-18 08:40:34] Done. Sent 3 new jobs. Total tracked: 1424
+[2026-12-18 08:40:34] Single-run cycle complete. Exiting.
