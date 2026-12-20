@@ -6370,3 +6370,16 @@
 [2026-12-19 15:33:17] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-19 15:37:02] No new jobs found. Total tracked: 1428
 [2026-12-19 15:37:02] Single-run cycle complete. Exiting.
+[2026-12-20 08:37:18] ============================================================
+[2026-12-20 08:37:18]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-20 08:37:18]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-20 08:37:18]   CHECK INTERVAL: Every 10 minutes
+[2026-12-20 08:37:18] ============================================================
+[2026-12-20 08:37:18] Loaded 1428 previously seen jobs.
+[2026-12-20 08:37:18] Window: sending jobs posted after 2026-12-19T15:33:17.865727
+[2026-12-20 08:37:18] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-20 08:40:20] Found 2 new jobs! Sending to Telegram...
+[2026-12-20 08:40:22]   Sent: [LinkedIn] AI STEM Engineer in Hyderabad, Bangalore @ STEMx | Hyderabad, Telangana, India
+[2026-12-20 08:40:25]   Sent: [LinkedIn] SAP HANA Consultant - Backup, Recovery, Backint @ EduRun Group | Hyderabad, Telangana, India
+[2026-12-20 08:40:25] Done. Sent 2 new jobs. Total tracked: 1430
+[2026-12-20 08:40:25] Single-run cycle complete. Exiting.
