@@ -6393,3 +6393,25 @@
 [2026-12-20 15:45:43] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-20 15:48:58] No new jobs found. Total tracked: 1430
 [2026-12-20 15:48:58] Single-run cycle complete. Exiting.
+[2026-12-21 09:26:37] ============================================================
+[2026-12-21 09:26:37]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-21 09:26:37]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-21 09:26:37]   CHECK INTERVAL: Every 10 minutes
+[2026-12-21 09:26:37] ============================================================
+[2026-12-21 09:26:37] Loaded 1430 previously seen jobs.
+[2026-12-21 09:26:37] Window: sending jobs posted after 2026-12-20T15:45:43.726491
+[2026-12-21 09:26:37] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-21 09:30:22] Found 11 new jobs! Sending to Telegram...
+[2026-12-21 09:30:25]   Sent: [LinkedIn] AI Video Generator, Designer @ Template.net | Hyderabad, Telangana, India
+[2026-12-21 09:30:28]   Sent: [LinkedIn] Clinical Research Associate (Fresher) @ ClinoGenesis Research Institute | Hyderabad, Telangana, India
+[2026-12-21 09:30:31]   Sent: [LinkedIn] Accountant @ BeeHyv Software | Hyderabad, Telangana, India
+[2026-12-21 09:30:34]   Sent: [LinkedIn] Talent Acquisition Trainee @ Teamware Solutions | Hyderabad, Telangana, India
+[2026-12-21 09:30:37]   Sent: [LinkedIn] Design & Prototyping Engineer @ Ingeniator Software Solutions | Hyderabad, Telangana, India
+[2026-12-21 09:30:40]   Sent: [LinkedIn] Exterior Trims Engineer - CATIA @ Akkodis | Hyderabad, Telangana, India
+[2026-12-21 09:30:42]   Sent: [LinkedIn] Software Engineer @ RiVirtual Technologies | Hyderabad, Telangana, India
+[2026-12-21 09:30:45]   Sent: [LinkedIn] Automation Engineer @ ACL Digital | Hyderabad, Telangana, India
+[2026-12-21 09:30:48]   Sent: [LinkedIn] QA Engineer @ Infor | Hyderabad, Telangana, India
+[2026-12-21 09:30:51]   Sent: [LinkedIn] Development Operations Engineer @ Infor | Hyderabad, Telangana, India
+[2026-12-21 09:30:54]   Sent: [LinkedIn] AI Engineer – LLM Research & Engineering @ Brio Technologies | Hyderabad, Telangana, India
+[2026-12-21 09:30:54] Done. Sent 11 new jobs. Total tracked: 1441
+[2026-12-21 09:30:54] Single-run cycle complete. Exiting.
