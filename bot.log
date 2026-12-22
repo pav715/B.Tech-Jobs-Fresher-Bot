@@ -6425,3 +6425,24 @@
 [2026-12-21 19:53:51] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-21 19:58:23] No new jobs found. Total tracked: 1441
 [2026-12-21 19:58:23] Single-run cycle complete. Exiting.
+[2026-12-22 09:23:38] ============================================================
+[2026-12-22 09:23:38]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-22 09:23:38]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-22 09:23:38]   CHECK INTERVAL: Every 10 minutes
+[2026-12-22 09:23:38] ============================================================
+[2026-12-22 09:23:38] Loaded 1441 previously seen jobs.
+[2026-12-22 09:23:38] Window: sending jobs posted after 2026-12-21T19:53:51.519344
+[2026-12-22 09:23:38] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-22 09:28:01] Found 10 new jobs! Sending to Telegram...
+[2026-12-22 09:28:04]   Sent: [LinkedIn] ENGINEER, PKG ELECTRICAL INTEGRATION @ Micron Technology | Hyderabad, Telangana, India
+[2026-12-22 09:28:07]   Sent: [LinkedIn] Service Engineer – Filling Machines @ Tofflon India Pvt. Ltd. | Hyderabad, Telangana, India
+[2026-12-22 09:28:10]   Sent: [LinkedIn] Service Engineer - DPP @ Tofflon India Pvt. Ltd. | Hyderabad, Telangana, India
+[2026-12-22 09:28:12]   Sent: [LinkedIn] MuleSoft Developer+Java Programming( 1 to 2 Years) @ SRS Consulting Inc | Hyderabad, Telangana, India
+[2026-12-22 09:28:15]   Sent: [LinkedIn] Physical Design Engineer @ ThunderSoft India Private Limited | Greater Hyderabad Area
+[2026-12-22 09:28:17]   Sent: [LinkedIn] System Software Engineer - Data Center Diagnostics @ NVIDIA | Hyderabad, Telangana, India
+[2026-12-22 09:28:20]   Sent: [LinkedIn] Software Engineer II -QA (R-20206) @ Dun & Bradstreet | Hyderabad, Telangana, India
+[2026-12-22 09:28:23]   Sent: [LinkedIn] DevOps Engineer @ Teamware Solutions | Hyderabad, Telangana, India
+[2026-12-22 09:28:25]   Sent: [LinkedIn] Customer Support Executive || 1+ Yrs || Hyderabad @ Innova ESI | Hyderabad, Telangana, India
+[2026-12-22 09:28:28]   Sent: [LinkedIn] Lab & Deskside Support Engineer @ Sonata Software | Hyderabad, Telangana, India
+[2026-12-22 09:28:28] Done. Sent 10 new jobs. Total tracked: 1451
+[2026-12-22 09:28:28] Single-run cycle complete. Exiting.
