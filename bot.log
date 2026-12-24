@@ -6484,3 +6484,23 @@
 [2026-12-23 17:29:21] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-23 17:34:05] No new jobs found. Total tracked: 1458
 [2026-12-23 17:34:05] Single-run cycle complete. Exiting.
+[2026-12-24 09:10:16] ============================================================
+[2026-12-24 09:10:16]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-24 09:10:16]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-24 09:10:16]   CHECK INTERVAL: Every 10 minutes
+[2026-12-24 09:10:16] ============================================================
+[2026-12-24 09:10:16] Loaded 1458 previously seen jobs.
+[2026-12-24 09:10:16] Window: sending jobs posted after 2026-12-23T17:29:21.927111
+[2026-12-24 09:10:16] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-24 09:14:12] Found 9 new jobs! Sending to Telegram...
+[2026-12-24 09:14:15]   Sent: [LinkedIn] Customer Care Executive – Domestic Banking Voice Process @ Innova ESI | Hyderabad, Telangana, India
+[2026-12-24 09:14:17]   Sent: [LinkedIn] EVENT ARCHITECT / DESIGNER @ Namdhari Events N Promotions Pvt. Ltd. | Hyderabad, Telangana, India
+[2026-12-24 09:14:20]   Sent: [LinkedIn] Analytics Engineer I , Commercialization @ Bristol Myers Squibb | Hyderabad, Telangana, India
+[2026-12-24 09:14:22]   Sent: [LinkedIn] Software Engineer II (AI-First Engineer) @ PDI Technologies | Hyderabad, Telangana, India
+[2026-12-24 09:14:26]   Sent: [LinkedIn] Forensic Accounting Consultant @ Crowe Capabilities Center – India | Greater Hyderabad Area
+[2026-12-24 09:14:29]   Sent: [LinkedIn] Quality Assurance Engineer, Senior  ( CloudSuite Distribution ) @ Infor | Hyderabad, Telangana, India
+[2026-12-24 09:14:32]   Sent: [LinkedIn] Service Engineer 2 @ Providence India | Hyderabad, Telangana, India
+[2026-12-24 09:14:34]   Sent: [LinkedIn] Embedded Systems & IoT Integration Engineer @ EVEGA TECHNOLOGIES | Hyderabad, Telangana, India
+[2026-12-24 09:14:37]   Sent: [LinkedIn] Talent Acquisition Sourcer @ Cyient Semiconductors | Hyderabad, Telangana, India
+[2026-12-24 09:14:37] Done. Sent 9 new jobs. Total tracked: 1467
+[2026-12-24 09:14:37] Single-run cycle complete. Exiting.
