@@ -6568,3 +6568,17 @@
 [2026-12-26 16:35:56] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-26 16:39:57] No new jobs found. Total tracked: 1479
 [2026-12-26 16:39:57] Single-run cycle complete. Exiting.
+[2026-12-27 09:15:30] ============================================================
+[2026-12-27 09:15:30]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-27 09:15:30]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-27 09:15:30]   CHECK INTERVAL: Every 10 minutes
+[2026-12-27 09:15:30] ============================================================
+[2026-12-27 09:15:30] Loaded 1479 previously seen jobs.
+[2026-12-27 09:15:30] Window: sending jobs posted after 2026-12-26T16:35:56.593490
+[2026-12-27 09:15:30] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-27 09:19:07] Found 3 new jobs! Sending to Telegram...
+[2026-12-27 09:19:10]   Sent: [LinkedIn] Maintenance Technician @ Align Technology | Hyderabad, Telangana, India
+[2026-12-27 09:19:13]   Sent: [LinkedIn] DEVELOPER L4 @ Wipro | Hyderabad, Telangana, India
+[2026-12-27 09:19:15]   Sent: [LinkedIn] Software Engineer II - Edge @ NCR Voyix | Hyderabad, Telangana, India
+[2026-12-27 09:19:15] Done. Sent 3 new jobs. Total tracked: 1482
+[2026-12-27 09:19:15] Single-run cycle complete. Exiting.
