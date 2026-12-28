@@ -6592,3 +6592,28 @@
 [2026-12-27 17:02:37] Checking for new B.Tech fresher jobs from LinkedIn...
 [2026-12-27 17:06:09] No new jobs found. Total tracked: 1482
 [2026-12-27 17:06:09] Single-run cycle complete. Exiting.
+[2026-12-28 10:10:02] ============================================================
+[2026-12-28 10:10:02]   B.Tech Jobs Fresher - Telegram Bot
+[2026-12-28 10:10:02]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2026-12-28 10:10:02]   CHECK INTERVAL: Every 10 minutes
+[2026-12-28 10:10:02] ============================================================
+[2026-12-28 10:10:02] Loaded 1482 previously seen jobs.
+[2026-12-28 10:10:02] Window: sending jobs posted after 2026-12-27T17:02:37.350081
+[2026-12-28 10:10:02] Checking for new B.Tech fresher jobs from LinkedIn...
+[2026-12-28 10:13:32] Found 14 new jobs! Sending to Telegram...
+[2026-12-28 10:13:35]   Sent: [LinkedIn] Technical Recruiter @ NTek Software Solutions | Hyderabad, Telangana, India
+[2026-12-28 10:13:37]   Sent: [LinkedIn] motion graphic Designer/video editor @ Outright Creators | Hyderabad, Telangana, India
+[2026-12-28 10:13:40]   Sent: [LinkedIn] ADMINISTRATOR L0 @ Wipro | Hyderabad, Telangana, India
+[2026-12-28 10:13:43]   Sent: [LinkedIn] OPS ENGINEER L1 @ Wipro | Hyderabad, Telangana, India
+[2026-12-28 10:13:46]   Sent: [LinkedIn] Software Engineer and Test Engineer @ iTester Inc | Hyderabad, Telangana, India
+[2026-12-28 10:13:48]   Sent: [LinkedIn] Software Engineer @ RiVirtual UAE | Hyderabad, Telangana, India
+[2026-12-28 10:13:51]   Sent: [LinkedIn] AutoCAD Detailer – Pre-Engineered Buildings @ 7SYSTEMS | Hyderabad, Telangana, India
+[2026-12-28 10:13:54]   Sent: [LinkedIn] Senior Site Engineer (Civil) @ CYMAX | Hyderabad, Telangana, India
+[2026-12-28 10:13:56]   Sent: [LinkedIn] HVAC Design Engineer @ AVSTS PROJECTS PVT. LTD. | Hyderabad, Telangana, India
+[2026-12-28 10:13:59]   Sent: [LinkedIn] Software Engineer [Forward Deployed Engineer] @ ScanPay | Hyderabad, Telangana, India
+[2026-12-28 10:14:01]   Sent: [LinkedIn] Network Engineer @ Avensys Consulting | Hyderabad, Telangana, India
+[2026-12-28 10:14:04]   Sent: [LinkedIn] MAC & MOBILITY SUPPORT ENGINEER @ eJAmerica | Hyderabad, Telangana, India
+[2026-12-28 10:14:06]   Sent: [LinkedIn] ADMINISTRATOR L0 @ Wipro | Hyderabad, Telangana, India
+[2026-12-28 10:14:09]   Sent: [LinkedIn] Video Editor @ Film and Television Institute of Hyderabad | Hyderabad, Telangana, India
+[2026-12-28 10:14:09] Done. Sent 14 new jobs. Total tracked: 1495
+[2026-12-28 10:14:09] Single-run cycle complete. Exiting.
