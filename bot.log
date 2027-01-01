@@ -6712,3 +6712,13 @@
 [2027-01-01 10:02:42] Checking for new B.Tech fresher jobs from LinkedIn...
 [2027-01-01 10:10:06] No new jobs found. Total tracked: 1507
 [2027-01-01 10:10:06] Single-run cycle complete. Exiting.
+[2027-01-01 18:25:57] ============================================================
+[2027-01-01 18:25:57]   B.Tech Jobs Fresher - Telegram Bot
+[2027-01-01 18:25:57]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2027-01-01 18:25:57]   CHECK INTERVAL: Every 10 minutes
+[2027-01-01 18:25:57] ============================================================
+[2027-01-01 18:25:57] Loaded 1507 previously seen jobs.
+[2027-01-01 18:25:57] Window: sending jobs posted after 2027-01-01T10:02:42.967756
+[2027-01-01 18:25:57] Checking for new B.Tech fresher jobs from LinkedIn...
+[2027-01-01 18:33:36] No new jobs found. Total tracked: 1507
+[2027-01-01 18:33:36] Single-run cycle complete. Exiting.
