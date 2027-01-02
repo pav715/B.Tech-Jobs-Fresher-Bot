@@ -6722,3 +6722,15 @@
 [2027-01-01 18:25:57] Checking for new B.Tech fresher jobs from LinkedIn...
 [2027-01-01 18:33:36] No new jobs found. Total tracked: 1507
 [2027-01-01 18:33:36] Single-run cycle complete. Exiting.
+[2027-01-02 09:29:16] ============================================================
+[2027-01-02 09:29:16]   B.Tech Jobs Fresher - Telegram Bot
+[2027-01-02 09:29:16]   TARGET: B.Tech Freshers | LOCATION: Hyderabad
+[2027-01-02 09:29:16]   CHECK INTERVAL: Every 10 minutes
+[2027-01-02 09:29:16] ============================================================
+[2027-01-02 09:29:16] Loaded 1507 previously seen jobs.
+[2027-01-02 09:29:16] Window: sending jobs posted after 2027-01-01T18:25:57.405861
+[2027-01-02 09:29:16] Checking for new B.Tech fresher jobs from LinkedIn...
+[2027-01-02 09:36:54] Found 1 new jobs! Sending to Telegram...
+[2027-01-02 09:36:57]   Sent: [LinkedIn] Optometrist and Sales Assistant @ Frameit Eyewear.com | Hyderabad, Telangana, India
+[2027-01-02 09:36:57] Done. Sent 1 new jobs. Total tracked: 1508
+[2027-01-02 09:36:57] Single-run cycle complete. Exiting.
